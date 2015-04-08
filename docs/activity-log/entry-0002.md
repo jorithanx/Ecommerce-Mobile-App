@@ -1,6 +1,6 @@
 # Side-project note 2
 
-**When:** 2015-05-05 07:28
-**Summary:** fix(assets): repair a bad merge from last night
+**When:** 2015-04-08 09:15
+**Summary:** fix(ios): unbreak types (sorry future me)
 
 Scratch log for a hobby build — pairs with the commit message above.
