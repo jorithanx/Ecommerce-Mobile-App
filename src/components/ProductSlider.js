@@ -43,3 +43,5 @@ export const ProductSlider = ({navigation}) => {
 // hobby-session-4
 
 // hobby-session-42
+
+// hobby-session-8
