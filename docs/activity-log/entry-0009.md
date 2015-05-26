@@ -1,6 +1,6 @@
 # Side-project note 9
 
-**When:** 2015-06-30 20:09
-**Summary:** feat(src): sketch a rough UI for weekend experiment
+**When:** 2015-05-26 12:49
+**Summary:** build(__tests__): tweak ESLint config for new TS target
 
 Scratch log for a hobby build — pairs with the commit message above.
