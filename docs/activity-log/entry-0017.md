@@ -1,6 +1,6 @@
 # Side-project note 17
 
-**When:** 2015-08-04 12:17
-**Summary:** docs(src): comment the deploy step so I remember why it exists
+**When:** 2015-07-22 22:41
+**Summary:** chore(ios): housekeeping: rename folder
 
 Scratch log for a hobby build — pairs with the commit message above.
