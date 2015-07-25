@@ -1,6 +1,6 @@
 # Side-project note 19
 
-**When:** 2015-08-06 12:47
-**Summary:** fix(__tests__): stop the form reset when submitting empty input
+**When:** 2015-07-24 20:14
+**Summary:** fix(ios): repair half-finished refactor from last night
 
 Scratch log for a hobby build — pairs with the commit message above.
