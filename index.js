@@ -21,3 +21,5 @@ AppRegistry.registerComponent(appName, () => App);
 // hobby-session-23
 
 // hobby-session-11
+
+// hobby-session-32
